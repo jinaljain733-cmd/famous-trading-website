@@ -2010,10 +2010,15 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
           ].join('\n');
 
           const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines)}`;
-          const opened = window.open(url, '_blank', 'noopener');
-          if (!opened) throw new Error('window.open returned null (likely blocked)');
           status.textContent = 'Opening WhatsApp with your enquiry filled in — just hit send there.';
           status.style.color = '#435e3f';
+          // Same-tab navigation instead of window.open(): popup blockers on mobile
+          // and desktop routinely block window.open() calls made from a form
+          // 'submit' handler (they don't treat it as a trusted user gesture the
+          // way a direct click is treated), which caused this to fail on every
+          // device. Navigating the current tab is not treated as a popup, so it
+          // is not subject to that blocking and works consistently everywhere.
+          window.location.href = url;
         } catch (submitErr) {
           console.error('[Famous Trading] Enquiry form submit failed:', submitErr);
           status.textContent = 'Something went wrong opening WhatsApp — please call/WhatsApp us directly at +91 70215 07599.';
@@ -2104,11 +2109,13 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
         ].join('\n');
 
         const url = `https://wa.me/${WA_NUMBER_CB}?text=${encodeURIComponent(lines)}`;
-        const opened = window.open(url, '_blank', 'noopener');
-        if (!opened) throw new Error('window.open returned null (likely blocked)');
         popupStatus.textContent = 'Opening WhatsApp with your request filled in — just hit send there.';
         popupStatus.style.color = '#435e3f';
         closePopup();
+        // Same-tab navigation instead of window.open() — see note in the enquiry
+        // form handler above for why: window.open() from a 'submit' handler was
+        // being blocked as an untrusted popup on every device.
+        window.location.href = url;
       } catch (submitErr) {
         console.error('[Famous Trading] Callback popup submit failed:', submitErr);
         popupStatus.textContent = 'Something went wrong opening WhatsApp — please call/WhatsApp us directly at +91 70215 07599.';
