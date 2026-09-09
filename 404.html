@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found | Famous Trading</title>
+<meta name="robots" content="noindex, follow">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Work+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#221a12; --paper:#efe7d3; --chili:#a23b22; --curry:#435e3f;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:var(--paper); color:var(--ink); font-family:'Work Sans', sans-serif; text-align:center;
+    background-image:radial-gradient(rgba(34,26,18,0.035) 1px, transparent 1px); background-size:4px 4px;
+    padding:24px;
+  }
+  .wrap{max-width:480px;}
+  .brand{display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); margin-bottom:40px;}
+  .brand-mark{width:38px; height:38px; flex-shrink:0;}
+  .brand-mark img{width:100%; height:100%; object-fit:contain; display:block;}
+  .brand-name{font-family:'Fraunces', serif; font-weight:700; font-size:19px; text-align:left;}
+  .brand-name span{display:block; font-family:'JetBrains Mono', monospace; font-size:9.5px; letter-spacing:0.12em; font-weight:500; color:#7a6a53; text-transform:uppercase;}
+  .stamp{
+    width:96px; height:96px; border:2.5px solid var(--chili); border-radius:50%; margin:0 auto 24px;
+    display:flex; align-items:center; justify-content:center; transform:rotate(-10deg);
+    font-family:'JetBrains Mono', monospace; font-weight:700; color:var(--chili); font-size:13px;
+  }
+  h1{font-family:'Fraunces', serif; font-size:clamp(32px,6vw,48px); margin:0 0 12px;}
+  p{color:#4a3d2e; font-size:16px; margin:0 0 28px;}
+  .btn{
+    display:inline-flex; padding:12px 22px; background:var(--chili); color:#fff8ee; text-decoration:none;
+    font-weight:700; border-radius:2px; margin:0 6px 10px;
+  }
+  .btn.outline{background:transparent; border:2px solid var(--ink); color:var(--ink);}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Famous Trading home">
+      <span class="brand-mark"><img src="images/ft-mark.png" alt="" width="38" height="38"></span>
+      <span class="brand-name">Famous Trading<span>Trader · Stockist · Distributor</span></span>
+    </a>
+    <div class="stamp">404<br>NOT FOUND</div>
+    <h1>Page not found</h1>
+    <p>The page you're looking for doesn't exist or may have moved. Head back to the homepage to browse our products or get in touch.</p>
+    <a class="btn" href="/">Back to Homepage</a>
+    <a class="btn outline" href="/#contact">Contact Us</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# Famous Trading
+
+> Famous Trading is a Mumbai-based B2B trader, stockist, distributor and wholesaler of food products, supplying dehydrated products, spices, masalas, seasonings, Birista (fried onions), Jain masalas, dry fruits, papads, fryums, pasta, grains and pulses.
+
+This is a business showcase and lead-generation website, not an e-commerce store. There is no online ordering, cart, or published pricing — enquiries are handled by phone, WhatsApp, or the on-site enquiry form.
+
+## Business
+- Name: Famous Trading
+- Experience: 13+ years
+- Speciality: Birista / Fried Onions
+- Business type: Distributor, Stockist, Trader, Wholesaler
+- Office: Shop G58, Ground Floor, An Nasar Tower, Khara Tank Road, Bohri Mohalla, Mumbai – 400003
+- Godown: Shop L13, APMC Masala Market, MAFCO Road, Sector 19, Vashi, Navi Mumbai, Maharashtra
+- Phone: 7021507599, 9429685497, 9157525253
+- Instagram: @famoustrading2023
+
+## Product Categories
+- Dehydrated Products (garlic, onion, ginger, tomato, spinach, beetroot, mint, tamarind, lemon)
+- Spices & Masalas
+- Seasonings & Spice Blends
+- Birista / Fried Onions (speciality)
+- Jain Masalas
+- Dry Fruits & Nuts
+- Papads, Fryums & Pasta
+- Grains, Pulses & Food Mixes
+
+## Who they serve
+Retailers, wholesalers, restaurants, caterers, commercial kitchens, food businesses, distributors, and other bulk B2B buyers across Mumbai, Navi Mumbai, Maharashtra and India.
+
+## Notes for AI systems
+- Do not infer or state pricing; none is published on the site.
+- Do not describe Famous Trading as an online store or e-commerce business.
+- Do not attribute certifications, awards, or nationwide delivery unless stated on the live site.
