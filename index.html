@@ -23,11 +23,7 @@
 
 <meta name="robots" content="index, follow">
 
-<!-- Google Search Console verification —
-     replace CONTENT_VALUE with the real token from Search Console
-     (Settings > Ownership verification > HTML tag) before launch, or remove this
-     line entirely and use the DNS verification method instead.
-<meta name="google-site-verification" content="CONTENT_VALUE"> -->
+<meta name="google-site-verification" content="--86K0CbbV5X4g1wchPua6q9gsu9r5fE9G0yECPKNy0">
 
 <!-- Icons -->
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -727,6 +723,7 @@ footer a:hover{color:#fff;}
   border-radius:var(--radius);
   width:100%; max-width:440px;
   max-height:calc(100vh - 48px);
+  max-height:calc(100dvh - 48px);
   overflow-y:auto;
   padding:32px 28px 28px;
   box-shadow:0 20px 60px rgba(0,0,0,0.35);
@@ -843,7 +840,6 @@ footer a:hover{color:#fff;}
   .brand-mark{width:34px; height:34px;}
   .cat-tiles-grid{grid-template-columns:1fr;}
   .stamp{width:88px; height:88px; font-size:10px;}
-  .about-visual-col .stamp{right:2px; top:2px;}
   .hero p.lede{font-size:16px;}
 }
 
@@ -909,6 +905,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 .about-eyebrow-row{display:flex; align-items:center; gap:10px; margin-bottom:14px;}
 .about-grid{grid-template-columns:0.9fr 1.1fr;}
 .about-visual-col{order:-1; position:sticky; top:96px; align-self:start;}
+.about-visual-col .stamp{position:absolute; right:-18px; top:-18px; left:auto;}
 .about h1.about-h1{font-size:clamp(30px,4vw,46px); margin:0 0 18px;}
 .about-subhead{font-size:clamp(19px,2.1vw,25px); font-weight:600; color:var(--ink-soft); margin:0 0 22px; line-height:1.3;}
 .about p.lede{font-size:17px; color:var(--ink-soft); line-height:1.7; max-width:60ch; margin:0 0 8px;}
@@ -919,7 +916,8 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 .trust-inline .trust-item .num{color:var(--chili); font-size:19px;}
 .trust-inline .trust-item .lbl{color:var(--ink-soft);}
 @media (max-width:720px){ .trust-inline{grid-template-columns:1fr 1fr;} .about-visual-col{order:0;} }
-@media (max-width:980px){ .about-grid{grid-template-columns:1fr !important;} .about-visual-col{order:0; position:static;} }
+@media (max-width:980px){ .about-grid{grid-template-columns:1fr !important;} .about-visual-col{order:0; position:relative; top:0;} .about-visual-col .stamp{right:12px; top:12px;} }
+@media (max-width:380px){ .about-visual-col .stamp{right:6px; top:6px;} }
 
 /* ============ PRODUCT GRID — strict 3 x 5, every card identical ============ */
 .cat-tiles-grid{grid-template-columns:repeat(3,1fr); align-items:stretch;}
@@ -951,18 +949,16 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 @media (prefers-reduced-motion: reduce){ [data-reveal]{opacity:1 !important; transform:none !important; transition:none !important;} }
 </style>
 
-<!-- Google Analytics 4 —
-     Replace G-XXXXXXXXXX below with the real GA4 Measurement ID before launch
-     (GA4 property > Admin > Data Streams > your web stream). Loaded with defer so
-     it never blocks rendering. Conversion events (form submit, WhatsApp click,
-     phone click) are already wired to fire through window.gtag further down the
-     page — see the "Conversion tracking" comment in the script block. -->
-<script defer src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<!-- Google Analytics 4 — loaded with defer so it never blocks rendering.
+     Conversion events (form submit, WhatsApp click, phone click) are already
+     wired to fire through window.gtag further down the page — see the
+     "Conversion tracking" comment in the script block. -->
+<script defer src="https://www.googletagmanager.com/gtag/js?id=G-4MZC84EHKG"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
   gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
+  gtag('config', 'G-4MZC84EHKG');
 </script>
 </head>
 <body>
@@ -1029,7 +1025,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 
         <div class="slider-slide" data-brand="sarang" role="group" aria-roledescription="slide" aria-label="1 of 4">
           <div class="slider-media">
-            <picture><source type="image/webp" srcset="images/brand/responsive/sarang-480w.webp 480w, images/brand/responsive/sarang-768w.webp 768w, images/brand/responsive/sarang-1024w.webp 1024w, images/brand/responsive/sarang-1600w.webp 1600w, images/brand/responsive/sarang-2171w.webp 2171w" sizes="100vw"><img class="slider-photo" src="images/brand/responsive/sarang-1024w.jpg" srcset="images/brand/responsive/sarang-480w.jpg 480w, images/brand/responsive/sarang-768w.jpg 768w, images/brand/responsive/sarang-1024w.jpg 1024w, images/brand/responsive/sarang-1600w.jpg 1600w, images/brand/responsive/sarang-2171w.jpg 2171w" sizes="100vw" alt="Sarang ginger and garlic paste jar" loading="eager" fetchpriority="high" width="2171" height="724"></picture>
+            <picture><source type="image/webp" srcset="images/brand/responsive/sarang-480w.webp 480w, images/brand/responsive/sarang-768w.webp 768w, images/brand/responsive/sarang-1024w.webp 1024w, images/brand/responsive/sarang-1600w.webp 1600w, images/brand/responsive/sarang-2171w.webp 2171w" sizes="200vw"><img class="slider-photo" src="images/brand/responsive/sarang-1024w.jpg" srcset="images/brand/responsive/sarang-480w.jpg 480w, images/brand/responsive/sarang-768w.jpg 768w, images/brand/responsive/sarang-1024w.jpg 1024w, images/brand/responsive/sarang-1600w.jpg 1600w, images/brand/responsive/sarang-2171w.jpg 2171w" sizes="200vw" alt="Sarang ginger and garlic paste jar" loading="eager" fetchpriority="high" width="2171" height="724"></picture>
             <div class="slider-media-gradient" aria-hidden="true"></div>
             <div class="slider-copy-wrap">
               <div class="container">
@@ -1045,7 +1041,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 
         <div class="slider-slide" data-brand="freshco" role="group" aria-roledescription="slide" aria-label="2 of 4">
           <div class="slider-media">
-            <picture><source type="image/webp" srcset="images/brand/responsive/freshco-480w.webp 480w, images/brand/responsive/freshco-768w.webp 768w, images/brand/responsive/freshco-1024w.webp 1024w, images/brand/responsive/freshco-1600w.webp 1600w, images/brand/responsive/freshco-2172w.webp 2172w" sizes="100vw"><img class="slider-photo" src="images/brand/responsive/freshco-1024w.jpg" srcset="images/brand/responsive/freshco-480w.jpg 480w, images/brand/responsive/freshco-768w.jpg 768w, images/brand/responsive/freshco-1024w.jpg 1024w, images/brand/responsive/freshco-1600w.jpg 1600w, images/brand/responsive/freshco-2172w.jpg 2172w" sizes="100vw" alt="Freshco papads stacked in a basket" loading="lazy" width="2172" height="724"></picture>
+            <picture><source type="image/webp" srcset="images/brand/responsive/freshco-480w.webp 480w, images/brand/responsive/freshco-768w.webp 768w, images/brand/responsive/freshco-1024w.webp 1024w, images/brand/responsive/freshco-1600w.webp 1600w, images/brand/responsive/freshco-2172w.webp 2172w" sizes="200vw"><img class="slider-photo" src="images/brand/responsive/freshco-1024w.jpg" srcset="images/brand/responsive/freshco-480w.jpg 480w, images/brand/responsive/freshco-768w.jpg 768w, images/brand/responsive/freshco-1024w.jpg 1024w, images/brand/responsive/freshco-1600w.jpg 1600w, images/brand/responsive/freshco-2172w.jpg 2172w" sizes="200vw" alt="Freshco papads stacked in a basket" loading="lazy" width="2172" height="724"></picture>
             <div class="slider-media-gradient" aria-hidden="true"></div>
             <div class="slider-copy-wrap">
               <div class="container">
@@ -1061,7 +1057,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 
         <div class="slider-slide" data-brand="royal-falooda" role="group" aria-roledescription="slide" aria-label="3 of 4">
           <div class="slider-media">
-            <picture><source type="image/webp" srcset="images/brand/responsive/royal-falooda-480w.webp 480w, images/brand/responsive/royal-falooda-768w.webp 768w, images/brand/responsive/royal-falooda-1024w.webp 1024w, images/brand/responsive/royal-falooda-1600w.webp 1600w, images/brand/responsive/royal-falooda-2171w.webp 2171w" sizes="100vw"><img class="slider-photo" src="images/brand/responsive/royal-falooda-1024w.jpg" srcset="images/brand/responsive/royal-falooda-480w.jpg 480w, images/brand/responsive/royal-falooda-768w.jpg 768w, images/brand/responsive/royal-falooda-1024w.jpg 1024w, images/brand/responsive/royal-falooda-1600w.jpg 1600w, images/brand/responsive/royal-falooda-2171w.jpg 2171w" sizes="100vw" alt="Royal Falooda Mix served with ice cream and rose petals" loading="lazy" width="2171" height="724"></picture>
+            <picture><source type="image/webp" srcset="images/brand/responsive/royal-falooda-480w.webp 480w, images/brand/responsive/royal-falooda-768w.webp 768w, images/brand/responsive/royal-falooda-1024w.webp 1024w, images/brand/responsive/royal-falooda-1600w.webp 1600w, images/brand/responsive/royal-falooda-2171w.webp 2171w" sizes="200vw"><img class="slider-photo" src="images/brand/responsive/royal-falooda-1024w.jpg" srcset="images/brand/responsive/royal-falooda-480w.jpg 480w, images/brand/responsive/royal-falooda-768w.jpg 768w, images/brand/responsive/royal-falooda-1024w.jpg 1024w, images/brand/responsive/royal-falooda-1600w.jpg 1600w, images/brand/responsive/royal-falooda-2171w.jpg 2171w" sizes="200vw" alt="Royal Falooda Mix served with ice cream and rose petals" loading="lazy" width="2171" height="724"></picture>
             <div class="slider-media-gradient" aria-hidden="true"></div>
             <div class="slider-copy-wrap">
               <div class="container">
@@ -1077,7 +1073,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
 
         <div class="slider-slide" data-brand="greatest" role="group" aria-roledescription="slide" aria-label="4 of 4">
           <div class="slider-media">
-            <picture><source type="image/webp" srcset="images/brand/responsive/greatest-480w.webp 480w, images/brand/responsive/greatest-768w.webp 768w, images/brand/responsive/greatest-1024w.webp 1024w, images/brand/responsive/greatest-1600w.webp 1600w, images/brand/responsive/greatest-2172w.webp 2172w" sizes="100vw"><img class="slider-photo" src="images/brand/responsive/greatest-1024w.jpg" srcset="images/brand/responsive/greatest-480w.jpg 480w, images/brand/responsive/greatest-768w.jpg 768w, images/brand/responsive/greatest-1024w.jpg 1024w, images/brand/responsive/greatest-1600w.jpg 1600w, images/brand/responsive/greatest-2172w.jpg 2172w" sizes="100vw" alt="Greatest sheer khurma mix served in a bowl" loading="lazy" width="2172" height="724"></picture>
+            <picture><source type="image/webp" srcset="images/brand/responsive/greatest-480w.webp 480w, images/brand/responsive/greatest-768w.webp 768w, images/brand/responsive/greatest-1024w.webp 1024w, images/brand/responsive/greatest-1600w.webp 1600w, images/brand/responsive/greatest-2172w.webp 2172w" sizes="200vw"><img class="slider-photo" src="images/brand/responsive/greatest-1024w.jpg" srcset="images/brand/responsive/greatest-480w.jpg 480w, images/brand/responsive/greatest-768w.jpg 768w, images/brand/responsive/greatest-1024w.jpg 1024w, images/brand/responsive/greatest-1600w.jpg 1600w, images/brand/responsive/greatest-2172w.jpg 2172w" sizes="200vw" alt="Greatest sheer khurma mix served in a bowl" loading="lazy" width="2172" height="724"></picture>
             <div class="slider-media-gradient" aria-hidden="true"></div>
             <div class="slider-copy-wrap">
               <div class="container">
@@ -1112,7 +1108,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
           <figure class="about-visual" style="position:relative;">
             <picture><source type="image/webp" srcset="images/brand/responsive/about-warehouse-480w.webp 480w, images/brand/responsive/about-warehouse-768w.webp 768w, images/brand/responsive/about-warehouse-1024w.webp 1024w, images/brand/responsive/about-warehouse-1122w.webp 1122w"><img src="images/brand/responsive/about-warehouse-1024w.jpg" srcset="images/brand/responsive/about-warehouse-480w.jpg 480w, images/brand/responsive/about-warehouse-768w.jpg 768w, images/brand/responsive/about-warehouse-1024w.jpg 1024w, images/brand/responsive/about-warehouse-1122w.jpg 1122w" alt="Sacks of spices and food ingredients stocked for wholesale supply" loading="lazy" width="700" height="875"></picture>
           </figure>
-          <div class="stamp" aria-hidden="true" style="position:absolute; right:-18px; top:-18px; left:auto;">13+ YEARS<br>IN TRADE</div>
+          <div class="stamp" aria-hidden="true">13+ YEARS<br>IN TRADE</div>
         </div>
 
         <div>
@@ -2052,8 +2048,11 @@ header.scrolled{box-shadow:0 6px 24px rgba(34,26,18,0.12);}
       if (safeSessionGet(CB_SEEN_KEY)) return;
       overlay.hidden = false;
       document.body.style.overflow = 'hidden';
-      const firstField = popupForm.querySelector('#cb-name');
-      if (firstField) firstField.focus();
+      // Focus the close button, not the Name field. Auto-focusing a text input
+      // instantly opens the mobile keyboard the moment this unsolicited popup
+      // appears, which shrinks the viewport and makes the dialog look like it
+      // has jumped to the wrong place on screen.
+      if (closeBtn) closeBtn.focus();
     }
 
     function closePopup(){
