@@ -4,7 +4,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
-![Custom Domain](https://img.shields.io/badge/Domain-famoustradingofficial.in-gold?style=flat)
+![Custom Domain](https://img.shields.io/badge/Domain-famousfoodstockist.in-gold?style=flat)
 ![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=flat&logo=google&logoColor=white)
 ![SEO](https://img.shields.io/badge/SEO-Optimised-brightgreen?style=flat)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat)
@@ -17,7 +17,7 @@ A fully responsive single-page B2B website built for **Famous Trading**, a Mumba
 
 ## 🌐 Live Website
 
-**[https://www.famoustradingofficial.in](https://www.famoustradingofficial.in)**
+**[https://www.famousfoodstockist.in](https://www.famousfoodstockist.in)**
 
 ---
 
@@ -40,11 +40,11 @@ A fully responsive single-page B2B website built for **Famous Trading**, a Mumba
 - Light client-side phone-number format validation on both forms
 - Honeypot spam trap on both forms (off-screen, not `display:none`, so it still fools bots without tripping accessibility scanners)
 - Responsive `<picture>` images — WebP with JPEG fallback, 4 sizes per photo (480/768/1024/1600w)
-- First hero slide loads `eager`/`fetchpriority="high"`; every other image lazy-loads
+- First hero slide loads `eager`/`fetchpriority="high"`; hero slides 2–7 load on demand (neighbours of the current slide are prepared after page load and on every slide change); every other image lazy-loads
 - Custom 404 page
 - Google Analytics 4 hook wired to real conversion events (form submit, WhatsApp click, phone click)
 - Favicon set — ico, 16/32/48px, SVG, Apple touch icon, PWA icons
-- Deployed on **Netlify** with custom domain `famoustradingofficial.in`
+- Deployed on **Netlify** with custom domain `famousfoodstockist.in`
 - Production security headers — HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy
 - Aggressive asset caching — WebP/JPEG/PNG cached for 1 year
 
@@ -98,7 +98,7 @@ A fully responsive single-page B2B website built for **Famous Trading**, a Mumba
 X-Frame-Options: SAMEORIGIN
 X-Content-Type-Options: nosniff
 Referrer-Policy: strict-origin-when-cross-origin
-Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=31536000; includeSubDomains
 ```
 
 ---
@@ -134,13 +134,17 @@ famous-trading/
 Deployed on **Netlify** with a custom domain.
 
 ```
-Live URL:  https://www.famoustradingofficial.in
+Live URL:  https://www.famousfoodstockist.in
 Platform:  Netlify
-Domain:    famoustradingofficial.in (custom, paid)
+Domain:    famousfoodstockist.in (custom)
 Pages:     Single-page site — catch-all redirect to 404.html for any other path
 ```
 
-**Before going live**, add a real GA4 Measurement ID (`index.html` currently has placeholder `G-XXXXXXXXXX` in two spots) and uncomment/complete the Search Console verification tag in `<head>`.
+**Before going live on the new domain**:
+
+1. In Netlify → Domain management, add `www.famousfoodstockist.in` as the primary domain and `famousfoodstockist.in` as an alias (the apex → www redirect in `netlify.toml` only works once the alias exists). Wait for the HTTPS certificate.
+2. In Google Search Console, add `https://www.famousfoodstockist.in/` as a new property, confirm the verification tag in `<head>` verifies it (replace the token if Google gives a new one), then submit `sitemap.xml`.
+3. In GA4 (Admin → Data streams), update the stream's website URL to the new domain. The Measurement ID in `index.html` is unchanged.
 
 ---
 
@@ -151,7 +155,7 @@ Trader · Stockist · Distributor · Wholesaler — Spices, Masalas, Birista & D
 📍 Office: Shop G58, An Nasar Tower, Khara Tank Road, Bohri Mohalla, Mumbai – 400003
 📍 Godown: Shop L13, APMC Masala Market, MAFCO Road, Sector 19, Vashi, Navi Mumbai
 💬 WhatsApp: +91 70215 07599
-🌐 [famoustradingofficial.in](https://www.famoustradingofficial.in)
+🌐 [famousfoodstockist.in](https://www.famousfoodstockist.in)
 
 ---
 

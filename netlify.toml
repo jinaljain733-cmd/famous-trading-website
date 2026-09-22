@@ -7,7 +7,7 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
 
 [[headers]]
   for = "/*.webp"
@@ -24,13 +24,13 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Force the bare apex domain to redirect to the canonical www version.
-# NOTE: this rule only fires once famoustradingofficial.in (no www) has been added
+# Keep a single canonical host: send the bare apex domain to the www version.
+# NOTE: this rule only fires once famousfoodstockist.in (no www) has been added
 # as a domain alias for this site in Netlify's Domain Management settings — a
 # redirect rule alone cannot claim a domain that isn't attached to the site yet.
 [[redirects]]
-  from = "https://famoustradingofficial.in/*"
-  to = "https://www.famoustradingofficial.in/:splat"
+  from = "https://famousfoodstockist.in/*"
+  to = "https://www.famousfoodstockist.in/:splat"
   status = 301
   force = true
 

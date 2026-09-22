@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.famoustradingofficial.in/sitemap.xml
+Sitemap: https://www.famousfoodstockist.in/sitemap.xml
