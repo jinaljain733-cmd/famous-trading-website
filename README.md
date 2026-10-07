@@ -9,7 +9,7 @@
 ![SEO](https://img.shields.io/badge/SEO-Optimised-brightgreen?style=flat)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat)
 
-> ⭐ **Freelance Client Project** — Real business, real domain, real deployment.
+> ⭐ **Client Project** — Real business, real domain, real deployment.
 
 A fully responsive single-page B2B website built for **Famous Trading**, a Mumbai-based trader, stockist, distributor and wholesaler of spices, masalas, Birista (fried onions), dehydrated food products, dry fruits, papad, pasta, grains and pulses. Built with pure HTML, CSS and JavaScript — deployed on Netlify with a custom domain, production-grade security headers, full technical SEO, structured data, and WhatsApp-based lead capture (no cart, checkout or backend required).
 
@@ -45,7 +45,7 @@ A fully responsive single-page B2B website built for **Famous Trading**, a Mumba
 - Google Analytics 4 hook wired to real conversion events (form submit, WhatsApp click, phone click)
 - Favicon set — ico, 16/32/48px, SVG, Apple touch icon, PWA icons
 - Deployed on **Netlify** with custom domain `famousfoodstockist.in`
-- Production security headers — HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy
+- Production security headers — HSTS, CSP, COOP, Permissions-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy
 - Aggressive asset caching — WebP/JPEG/PNG cached for 1 year
 
 ---
@@ -86,7 +86,7 @@ A fully responsive single-page B2B website built for **Famous Trading**, a Mumba
 - JSON-LD structured data: `Organization`, two `LocalBusiness` entities (Office + Godown, each with `geo` and `openingHoursSpecification`), `WebSite`, `FAQPage`
 - All 218 product names rendered into static, crawlable HTML (not JS-only) inside each category panel
 - Responsive `<picture>` images — WebP source + JPEG fallback, 480/768/1024/1600w
-- Google Analytics 4 snippet ready — drop in your real Measurement ID
+- Google Analytics 4 live (Measurement ID in `index.html`); the GA library loads after the page finishes loading or on first interaction, so it never competes with the hero/LCP images
 - Google Search Console verification tag ready (commented, drop in your real token)
 - Favicon set — all sizes including Apple touch icon and PWA icons
 
@@ -98,8 +98,13 @@ A fully responsive single-page B2B website built for **Famous Trading**, a Mumba
 X-Frame-Options: SAMEORIGIN
 X-Content-Type-Options: nosniff
 Referrer-Policy: strict-origin-when-cross-origin
-Strict-Transport-Security: max-age=31536000; includeSubDomains
+Strict-Transport-Security: max-age=31536000; includeSubDomains   (no preload, by choice)
+Cross-Origin-Opener-Policy: same-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+Content-Security-Policy: see netlify.toml
 ```
+
+The CSP allows this site plus Google Fonts and Google Analytics only. It keeps `'unsafe-inline'` for scripts and styles because the page uses inline `<script>`/`<style>` blocks. **If you add a new third-party script, font, map or embed, add its host to the CSP in `netlify.toml` or it will be blocked.** `netlify.toml`, `README.md` and `.gitignore` are blocked from being served publicly via redirect rules.
 
 ---
 
@@ -120,7 +125,9 @@ famous-trading/
 ├── icon-192.png / icon-192-maskable.png / icon-512.png  # PWA icons
 ├── og-image.jpg                   # Open Graph social preview image
 ├── images/
-│   ├── ft-mark.png                # "FT" roundel brand mark
+│   ├── ft-mark.png                # "FT" roundel brand mark (400px, used in JSON-LD logo)
+│   ├── ft-mark-76.webp            # Small WebP of the mark used in header/footer/404
+│   ├── brand-marquee/             # Brand logo images (+ sm/ phone-sized versions)
 │   └── brand/
 │       ├── *.webp                 # Source photography
 │       └── responsive/            # Generated WebP + JPEG variants (480/768/1024/1600w)
@@ -161,7 +168,7 @@ Trader · Stockist · Distributor · Wholesaler — Spices, Masalas, Birista & D
 
 ## 👩‍💻 Built By
 
-**Jinal Jain** — Freelance Frontend Developer & Technical SEO Specialist
+**Jinal Jain** — Frontend Developer & Technical SEO Specialist
 🌐 [growoninternet.com](https://www.growoninternet.com/)
 
 ---

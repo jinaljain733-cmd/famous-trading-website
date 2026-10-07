@@ -6,14 +6,23 @@ This is a business showcase and lead-generation website, not an e-commerce store
 
 ## Business
 - Name: Famous Trading
-- Website: https://www.famousfoodstockist.in/
+- Website: [www.famousfoodstockist.in](https://www.famousfoodstockist.in/)
 - Experience: 13+ years
 - Speciality: Birista / Fried Onions
 - Business type: Distributor, Stockist, Trader, Wholesaler
-- Office: Shop G58, Ground Floor, An Nasar Tower, Khara Tank Road, Bohri Mohalla, Mumbai – 400003
-- Godown: Shop L13, APMC Masala Market, MAFCO Road, Sector 19, Vashi, Navi Mumbai, Maharashtra
+- Office: Shop G58, Ground Floor, An Nasar Tower, Khara Tank Road, Bohri Mohalla, Mumbai – 400003 ([map](https://www.google.com/maps/search/?api=1&query=An+Nasar+Tower%2C+Khara+Tank+Road%2C+Bohri+Mohalla%2C+Mumbai+400003))
+- Godown: Shop L13, APMC Masala Market, MAFCO Road, Sector 19, Vashi, Navi Mumbai, Maharashtra ([map](https://www.google.com/maps/search/?api=1&query=APMC+Masala+Market%2C+MAFCO+Road%2C+Sector+19%2C+Vashi%2C+Navi+Mumbai))
 - Phone: 7021507599, 9429685497, 9157525253
-- Instagram: @famoustrading2023
+- Instagram: [@famoustrading2023](https://www.instagram.com/famoustrading2023)
+- WhatsApp: [+91 70215 07599](https://wa.me/917021507599)
+
+## Pages
+- [Home](https://www.famousfoodstockist.in/)
+- [About](https://www.famousfoodstockist.in/#about)
+- [Brands we distribute](https://www.famousfoodstockist.in/#brands)
+- [Products](https://www.famousfoodstockist.in/#products)
+- [FAQ](https://www.famousfoodstockist.in/#faq)
+- [Contact](https://www.famousfoodstockist.in/#contact)
 
 ## Product Categories
 - Dehydrated Products (garlic, onion, ginger, tomato, spinach, beetroot, mint, tamarind, lemon)
