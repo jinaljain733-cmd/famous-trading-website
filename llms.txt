@@ -1,6 +1,6 @@
 # Famous Trading
 
-> Famous Trading is a Mumbai-based B2B trader, stockist, distributor and wholesaler of food products, supplying dehydrated products, spices, masalas, seasonings, Birista (fried onions), Jain masalas, dry fruits, papads, fryums, pasta, grains and pulses.
+> Famous Trading is a Mumbai-based food products stockist, distributor, supplier, trader and wholesaler for B2B buyers, supplying dehydrated products, spices, masalas, seasonings, Birista (fried onions), Jain masalas, dry fruits, papads, fryums, pasta, grains and pulses.
 
 This is a business showcase and lead-generation website, not an e-commerce store. There is no online ordering, cart, or published pricing — enquiries are handled by phone, WhatsApp, or the on-site enquiry form.
 
@@ -9,7 +9,7 @@ This is a business showcase and lead-generation website, not an e-commerce store
 - Website: [www.famousfoodstockist.in](https://www.famousfoodstockist.in/)
 - Experience: 13+ years
 - Speciality: Birista / Fried Onions
-- Business type: Distributor, Stockist, Trader, Wholesaler
+- Business type: Stockist, Distributor, Supplier, Trader, Wholesaler
 - Office: Shop G58, Ground Floor, An Nasar Tower, Khara Tank Road, Bohri Mohalla, Mumbai – 400003 ([map](https://www.google.com/maps/search/?api=1&query=An+Nasar+Tower%2C+Khara+Tank+Road%2C+Bohri+Mohalla%2C+Mumbai+400003))
 - Godown: Shop L13, APMC Masala Market, MAFCO Road, Sector 19, Vashi, Navi Mumbai, Maharashtra ([map](https://www.google.com/maps/search/?api=1&query=APMC+Masala+Market%2C+MAFCO+Road%2C+Sector+19%2C+Vashi%2C+Navi+Mumbai))
 - Phone: 7021507599, 9429685497, 9157525253
@@ -23,6 +23,9 @@ This is a business showcase and lead-generation website, not an e-commerce store
 - [Products](https://www.famousfoodstockist.in/#products)
 - [FAQ](https://www.famousfoodstockist.in/#faq)
 - [Contact](https://www.famousfoodstockist.in/#contact)
+
+## Brand partners
+- [Sarang ginger & garlic paste](https://sarangfoods.com/)
 
 ## Product Categories
 - Dehydrated Products (garlic, onion, ginger, tomato, spinach, beetroot, mint, tamarind, lemon)
